@@ -232,3 +232,5 @@ require (
 // wekan/FerretDB, the v1 fork WeKan ships, is checked out beside this plugin -
 // in WeKan's .tools/w/ and in Weddy's build.
 replace github.com/FerretDB/FerretDB => ../FerretDB
+
+replace github.com/FerretDB/wire => ../FerretDB/third_party/wire
